@@ -17,6 +17,10 @@ document.addEventListener("DOMContentLoaded", () => {
       window.open("https://lab.nir.rip/", "_blank");
       return "Accessing <a href='https://lab.nir.rip/' class='cmd-link' target='_blank'>Blog & Writeups</a>...";
     },
+    models: () => {
+      window.open("https://models.nir.rip", "_blank");
+      return "Opening <a href='https://models.nir.rip' class='cmd-link' target='_blank'>model archive</a>...";
+    },
     pgp: () => {
       window.open("/GAhbMNZYJv.txt", "_blank");
       return "Fetching <a href='/GAhbMNZYJv.txt' class='cmd-link' target='_blank'>PGP public key</a>...";
@@ -29,13 +33,13 @@ email: <a href="mailto:ly@nir.rip" class="cmd-link">ly@nir.rip</a> | github: <a 
     ls: () => `Type or click a command to navigate:
 services - Services I run
 <a href="https://lab.nir.rip" class="cmd-link" target="_blank">blog</a>     - Writeups and notes
+<a href="https://models.nir.rip" class="cmd-link" target="_blank">models</a>   - Open model weights I seed
 <a href="/GAhbMNZYJv.txt" class="cmd-link" target="_blank">pgp</a>      - PGP public key
 <a href="https://status.nir.rip" class="cmd-link" target="_blank">status</a>   - Status page`,
 
     services: () => `nir.rip/
 ├── <a href="https://nir.rip" class="cmd-link">nir.rip</a>           # Personal lab and index
-├── <a href="https://lab.nir.rip" class="cmd-link" target="_blank">lab.nir.rip</a>       # Blog: writeups and notes
-├── <a href="https://status.nir.rip" class="cmd-link" target="_blank">status.nir.rip</a>    # Public uptime for exposed services
+├── <a href="https://models.nir.rip" class="cmd-link" target="_blank">models.nir.rip</a>    # Open model weights over BitTorrent
 └── <a href="https://mail.nir.rip" class="cmd-link" target="_blank">mail.nir.rip</a>      # Self-hosted email (SMTP/IMAP)`,
 
     secret: () =>
